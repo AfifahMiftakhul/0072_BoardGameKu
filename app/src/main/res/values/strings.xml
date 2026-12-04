@@ -1,3 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">0072_BoardGameKu</string>
+
+    <!-- Nama Aplikasi -->
+    <string name="app_name">BoardGameKu</string>
+    <string name="app_description">Sistem Manajemen Peminjaman Board Game</string>
+
+    <!-- Login -->
+    <string name="login_title">Selamat Datang!</string>
+    <string name="login_subtitle">Silakan login untuk melanjutkan.</string>
+    <string name="email">Email</string>
+    <string name="email_hint">Masukkan email</string>
+    <string name="password">Password</string>
+    <string name="password_hint">Masukkan password</string>
+    <string name="login_button">Login</string>
+    <string name="no_account">Belum punya akun?</string>
+    <string name="register_link">Daftar</string>
+    <string name="show_password">Lihat</string>
+    <string name="hide_password">Sembunyikan</string>
+
+    <!-- Register -->
+    <string name="register_title">Buat Akun</string>
+    <string name="register_subtitle">Daftarkan akun Admin untuk menggunakan BoardGameKu.</string>
+    <string name="register_button">Daftar</string>
+    <string name="have_account">Sudah punya akun?</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_admin">Selamat Datang, Admin!</string>
+    <string name="dashboard_subtitle">Kelola board game dan peminjaman Anda.</string>
+    <string name="summary">Ringkasan</string>
+    <string name="main_menu">Menu Utama</string>
+    <string name="logout">Logout</string>
+    <string name="board_game">Board Game</string>
+    <string name="borrower">Peminjam</string>
+    <string name="loan">Peminjaman</string>
+
+    <!-- Board Game -->
+    <string name="board_game_subtitle">Kelola daftar dan stok board game Anda.</string>
+    <string name="search_board_game">Cari Board Game</string>
+    <string name="search_hint">Masukkan nama board game</string>
+    <string name="add_board_game">Tambah Board Game</string>
+    <string name="edit_board_game">Edit Board Game</string>
+    <string name="delete_board_game">Hapus Board Game</string>
+    <string name="board_game_name">Nama Board Game</string>
+    <string name="stock">Stok</string>
+    <string name="stock_available">Stok tersedia</string>
+    <string name="empty_board_game">Belum ada data Board Game.</string>
+    <string name="board_game_not_found">Board Game tidak ditemukan.</string>
+
+    <!-- Peminjam -->
+    <string name="borrower_subtitle">Kelola data peminjam board game.</string>
+    <string name="add_borrower">Tambah Peminjam</string>
+    <string name="borrower_name">Nama Peminjam</string>
+    <string name="borrower_name_hint">Masukkan nama peminjam</string>
+    <string name="phone_number">Nomor Telepon</string>
+    <string name="phone_hint">Masukkan nomor telepon</string>
+    <string name="delete_borrower">Hapus Peminjam</string>
+    <string name="empty_borrower">Belum ada data peminjam.</string>
+
+    <!-- Peminjaman -->
+    <string name="loan_subtitle">Kelola transaksi peminjaman dan pengembalian.</string>
+    <string name="add_loan">Tambah Peminjaman</string>
+    <string name="select_borrower">Pilih Peminjam</string>
+    <string name="select_board_game">Pilih Board Game</string>
+    <string name="quantity">Jumlah</string>
+    <string name="loan_date">Tanggal Pinjam</string>
+    <string name="return_date">Tanggal Kembali</string>
+    <string name="return_board_game">Kembalikan</string>
+    <string name="return_confirmation">Konfirmasi Pengembalian</string>
+    <string name="returned">Sudah dikembalikan</string>
+    <string name="not_returned">Belum dikembalikan</string>
+    <string name="empty_loan">Belum ada transaksi peminjaman.</string>
+
+    <!-- Tombol Umum -->
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="confirm">Ya, Konfirmasi</string>
+    <string name="back">Kembali</string>
+    <string name="open">Buka</string>
+    <string name="yes_logout">Ya, Logout</string>
+    <string name="yes_delete">Ya, Hapus</string>
+    <string name="yes_return">Ya, Kembalikan</string>
+
+    <!-- Validasi -->
+    <string name="email_required">Email wajib diisi.</string>
+    <string name="email_invalid">Format email tidak valid.</string>
+    <string name="password_required">Password wajib diisi.</string>
+    <string name="name_required">Nama wajib diisi.</string>
+    <string name="phone_required">Nomor telepon wajib diisi.</string>
+    <string name="quantity_required">Jumlah pinjaman minimal 1.</string>
+
 </resources>
